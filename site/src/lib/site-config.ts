@@ -9,7 +9,7 @@ export const siteConfig = {
   url: "https://www.izaldobacelar.com",
   location: "Recife, Pernambuco — Brasil",
   instagram: "https://instagram.com/izaldobacelar",
-  whatsappNumber: "5581999476729",
+  whatsappNumber: "5581992763920",
   whatsappMessage: "Olá! Vim pelo site e gostaria de falar sobre um projeto.",
   email: "contato@izaldobacelar.com",
 };
